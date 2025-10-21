@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Ecuaciones Resueltas - Desglose Detallado</title>
+    
+    <!-- 1. Carga de fuentes requeridas (Anton y Oswald) -->
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- 2. Estilos CSS3 (Responsive para móvil ≤ 480px) -->
+    <style>
+        :root {
+            --color-primary: #8a2be2; /* Azul violeta */
+            --color-bg: #1e1e1e; /* Fondo oscuro */
+            --color-card-bg: #2d2d2d; /* Fondo de la tarjeta */
+            --color-formula-bg: #1a1a1a; /* Fondo del bloque de fórmula */
+            --color-text: #e0e0e0; /* Texto principal */
+            --color-title: #ffffff; /* Títulos */
+            --color-result: #ff5555; /* Rojo para el resultado */
+            --font-anton: 'Anton', sans-serif;
+            --font-oswald: 'Oswald', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-oswald);
+            background-color: var(--color-bg);
+            margin: 0;
+            padding: 0;
+            color: var(--color-text);
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 10px;
+        }
+
+        h1, h2 {
+            font-family: var(--font-anton);
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 10px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: var(--color-title);
+        }
+        
+        h2 {
+            font-size: 1.5em;
+            padding-top: 20px;
+            border-top: 2px solid #444;
+            color: var(--color-primary);
+        }
+
+        .explanation {
+            background-color: var(--color-card-bg);
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border-left: 5px solid var(--color-primary);
+        }
+
+        .equation-card {
+            background-color: var(--color-card-bg);
+            border: 1px solid #444;
+            border-left: 10px solid var(--color-primary);
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .eq-title {
+            font-family: var(--font-anton);
+            color: var(--color-title);
+            font-size: 1.6em;
+            margin-bottom: 10px;
+        }
+
+        .eq-formula {
+            background-color: var(--color-formula-bg);
+            padding: 10px;
+            border-radius: 4px;
+            margin: 15px 0;
+            overflow-x: auto;
+        }
+        
+        .result {
+            font-weight: 700;
+            color: var(--color-result); 
+            font-size: 1.5em;
+            margin-top: 10px;
+            text-align: right;
+            font-family: var(--font-anton);
+        }
+        
+        .mjx-container {
+            font-size: 1.2em !important;
+            text-align: center;
+            padding: 8px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>10 Ecuaciones Resueltas</h1>
+    <div class="explanation">
+        <p><b>Paneitaaa:</b> Patria njdaaa</p>
+    </div>
+
+    <h2>I. Cinemática: Movimiento Rectilíneo</h2>
+
+    <!-- ECUACIÓN 1: MRU (Tiempo) -->
+    <div class="equation-card">
+        <div class="eq-title">Ecuación 1 (Tiempo)</div>
+        <p><b>Explicación Detallada:</b> Movimiento Rectilíneo Uniforme (MRU). La velocidad es constante. Usamos la fórmula d = v · t y despejamos el tiempo (t).</p>
+        <div class="eq-formula">
+            <p><b>1. Fórmula de Despeje:</b></p>
+            \[t = \frac{d}{v}\]
+            <p><b>2. Sustitución y Cálculo:</b></p>
+            \[t = \frac{10}{1/2} = 20\]
+        </div>
+        <div class="result">Tiempo (t) = 20 s</div>
+    </div>
+
+    <!-- ECUACIÓN 2: MRUA (Velocidad Final) -->
+    <div class="equation-card">
+        <div class="eq-title">Ecuación 2 (Velocidad Final)</div>
+        <p><b>Explicación Detallada:</b> Movimiento Rectilíneo Uniformemente Acelerado (MRUA). Asumimos que parte del reposo (v_i = 0). Usamos la fórmula v_f = v_i + a · t.</p>
+        <div class="eq-formula">
+            <p><b>1. Fórmula y Sustitución:</b></p>
+            \[v_f = 0 + 5 \cdot \left(\frac{3}{4}\right)\]
+            <p><b>2. Cálculo Final:</b></p>
+            \[v_f = \frac{15}{4} = 3.75\]
+        </div>
+        <div class="result">Velocidad Final (v_f) = 3.75 m/s</div>
+    </div>
+
+    <!-- ECUACIÓN 3: MRUA (Distancia) -->
+    <div class="equation-card">
+        <div class="eq-title">Ecuación 3 (Distancia)</div>
+        <p><b>Explicación Detallada:</b> Usamos la ecuación de Torricelli para encontrar la distancia sin el tiempo. Asumiendo v_i = 0, despejamos la distancia (d).</p>
+        <div class="eq-formula">
+            <p><b>1. Fórmula de Despeje:</b></p>
+            \[d = \frac{v_f^2}{2a}\]
+            <p><b>2. Sustitución y Cálculo:</b></p>
+            \[d = \frac{5^2}{2 \cdot (3/2)} = \frac{25}{3}\]
+        </div>
+        <div class="result">Distancia (d) ≈ 8.33 m</div>
+    </div>
+
+    <!-- ECUACIÓN 4: MRUA (Tiempo) -->
+    <div class="equation-card">
+        <div class="eq-title">Ecuación 4 (Tiempo)</div>
+        <p><b>Explicación Detallada:</b> Usamos la ecuación de posición. Como v_i=0, se simplifica y podemos despejar t.</p>
+        <div class="eq-formula">
+            <p><b>1. Fórmula de Despeje:</b></p>
+            \[t = \sqrt{\frac{2d}{a}}\]
+            <p><b>2. Sustitución y Cálculo:</b></p>
+            \[t = \sqrt{\frac{2 \cdot 5}{2/3}} = \sqrt{15}\]
+        </div>
+        <div class="result">Tiempo (t) ≈ 3.87 s</div>
+    </div>
+
+    <!-- ECUACIÓN 5: MRUA (Velocidad Final) -->
+    <div class="equation-card">
+        <div class="eq-title">Ecuación 5 (Velocidad Final)</div>
+        <p><b>Explicación Detallada:</b> Usamos la fórmula de la distancia basada en la velocidad promedio y despejamos la velocidad final (v_f).</p>
+        <div class="eq-formula">
+            <p><b>1. Fórmula de Despeje:</b></p>
+            \[v_f = \frac{2d}{t} - v_i\]
+            <p><b>2. Sustitución y Cálculo:</b></p>
+            \[v_f = \frac{2 \cdot 50}{3} - 2 = \frac{94}{3}\]
+        </div>
+        <div class="result">Velocidad Final (v_f) ≈ 31.33 m/s</div>
+    </div>
+
+    <!-- ECUACIÓN 6: MRUA (Tiempo) -->
+    <div class="equation-card">
+        <div class="eq-title">Ecuación 6 (Tiempo)</div>
+        <p><b>Explicación Detallada:</b> Despejamos el tiempo (t) de la definición de aceleración.</p>
+        <div class="eq-formula">
+            <p><b>1. Fórmula y Cálculo:</b></p>
+            \[t = \frac{v_f - v_i}{a} = \frac{2 - 1.5}{5} = 0.1\]
+        </div>
+        <div class="result">Tiempo (t) = 0.1 s</div>
+    </div>
+
+    <!-- ECUACIÓN 7: MRUA (Tiempo) -->
+    <div class="equation-card">
+        <div class="eq-title">Ecuación 7 (Tiempo)</div>
+        <p><b>Explicación Detallada:</b> Mismo principio que la ecuación anterior.</p>
+        <div class="eq-formula">
+            <p><b>1. Fórmula y Cálculo:</b></p>
+            \[t = \frac{v_f - v_i}{a} = \frac{2 - 0.5}{10} = 0.15\]
+        </div>
+        <div class="result">Tiempo (t) = 0.15 s</div>
+    </div>
+
+    <!-- ECUACIÓN 8: MRUA (Aceleración) -->
+    <div class="equation-card">
+        <div class="eq-title">Ecuación 8 (Aceleración)</div>
+        <p><b>Explicación Detallada:</b> Despejamos la aceleración (a) de la ecuación de posición completa.</p>
+        <div class="eq-formula">
+            <p><b>1. Fórmula de Despeje:</b></p>
+            \[a = \frac{2 (d - v_i t)}{t^2}\]
+            <p><b>2. Sustitución y Cálculo:</b></p>
+            \[a = \frac{2 \left(20 - \frac{2}{3} \cdot \frac{1}{2}\right)}{\left(\frac{1}{2}\right)^2} = \frac{472}{3}\]
+        </div>
+        <div class="result">Aceleración (a) ≈ 157.33 m/s²</div>
+    </div>
+
+    <h2>II. Geometría: Área del Trapecio</h2>
+
+    <div class="explanation">
+        <p><b>Profesor:</b> Para las ecuaciones 9 y 10, "aceleración 20" es el <b>Área (A=20)</b>. La fórmula es A = ½ (B+b) h.</p>
+    </div>
+
+    <!-- ECUACIÓN 9: Geometría (Altura) -->
+    <div class="equation-card">
+        <div class="eq-title">Ecuación 9 (Altura h)</div>
+        <p><b>Explicación Detallada:</b> Despejamos la altura (h) de la fórmula del área.</p>
+        <div class="eq-formula">
+            <p><b>1. Fórmula y Cálculo:</b></p>
+            \[h = \frac{2 A}{B + b} = \frac{2 \cdot 20}{(3/2) + (1/2)} = \frac{40}{2} = 20\]
+        </div>
+        <div class="result">Altura (h) = 20</div>
+    </div>
+    
+    <!-- ECUACIÓN 10: Geometría (Falta de datos) -->
+    <div class="equation-card" style="border-left: 10px solid var(--color-result);">
+        <div class="eq-title">Ecuación 10 (Imposible de Resolver)</div>
+        <p><b>Explicación Detallada:</b> La fórmula tiene 4 variables. Solo conocemos 2 (A y B). Nos quedan dos incógnitas (b y h), por lo que no se puede resolver.</p>
+        <div class="eq-formula">
+            <p><b>Ecuación con Incógnitas:</b></p>
+            \[20 = \frac{1}{2} \left(\frac{2}{3} + b\right) h\]
+        </div>
+        <div class="result">Resultado: Imposible de determinar.</div>
+    </div>
+    
+    <div style="height: 50px;"></div>
+</div>
+
+<!-- 3. SCRIPT DE MATHJAX AL FINAL DEL BODY (MÉTODO ROBUSTO) -->
+<script>
+    // Paso 1: Configurar MathJax
+    window.MathJax = {
+      tex: {
+        displayMath: [['\\[', '\\]']],
+        inlineMath: [['$', '$']]
+      },
+      svg: {
+        fontCache: 'global'
+      }
+    };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<script>
+    // Paso 2: Dar la orden de renderizar cuando todo esté listo
+    MathJax.startup = {
+        ready: () => {
+            MathJax.startup.defaultReady();
+            MathJax.startup.promise.then(() => {
+                console.log("MathJax está listo y ha renderizado las fórmulas.");
+            });
+        }
+    };
+</script>
+
+</body>
+</html>
